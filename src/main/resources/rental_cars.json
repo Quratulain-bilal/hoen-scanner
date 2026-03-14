@@ -1,0 +1,47 @@
+[
+  {
+    "city": "petalborough",
+    "kind": "rental_car",
+    "title": "Budget Car Rental Petalborough"
+  },
+  {
+    "city": "petalborough",
+    "kind": "rental_car",
+    "title": "Express Auto Hire Petalborough"
+  },
+  {
+    "city": "petalborough",
+    "kind": "rental_car",
+    "title": "City Wheels Petalborough"
+  },
+  {
+    "city": "rustburg",
+    "kind": "rental_car",
+    "title": "Rustburg Premium Car Rental"
+  },
+  {
+    "city": "rustburg",
+    "kind": "rental_car",
+    "title": "AutoRent Rustburg"
+  },
+  {
+    "city": "rustburg",
+    "kind": "rental_car",
+    "title": "EasyDrive Rustburg"
+  },
+  {
+    "city": "shaleport",
+    "kind": "rental_car",
+    "title": "Shaleport Vehicle Hire"
+  },
+  {
+    "city": "shaleport",
+    "kind": "rental_car",
+    "title": "Coastal Car Rental Shaleport"
+  },
+  {
+    "city": "shaleport",
+    "kind": "rental_car",
+    "title": "QuickRide Shaleport"
+  }
+]

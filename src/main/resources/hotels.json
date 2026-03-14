@@ -1,0 +1,47 @@
+[
+  {
+    "city": "petalborough",
+    "kind": "hotel",
+    "title": "The Grand Petalborough Hotel"
+  },
+  {
+    "city": "petalborough",
+    "kind": "hotel",
+    "title": "Petalborough Inn & Suites"
+  },
+  {
+    "city": "petalborough",
+    "kind": "hotel",
+    "title": "Riverside Lodge Petalborough"
+  },
+  {
+    "city": "rustburg",
+    "kind": "hotel",
+    "title": "Rustburg Central Hotel"
+  },
+  {
+    "city": "rustburg",
+    "kind": "hotel",
+    "title": "The Rustburg Arms"
+  },
+  {
+    "city": "rustburg",
+    "kind": "hotel",
+    "title": "Hilltop Retreat Rustburg"
+  },
+  {
+    "city": "shaleport",
+    "kind": "hotel",
+    "title": "Shaleport Seaside Resort"
+  },
+  {
+    "city": "shaleport",
+    "kind": "hotel",
+    "title": "Harbor View Hotel Shaleport"
+  },
+  {
+    "city": "shaleport",
+    "kind": "hotel",
+    "title": "The Shaleport Plaza"
+  }
+]
